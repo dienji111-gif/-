@@ -1495,7 +1495,7 @@
     connecting = true;
     return new Promise((resolve, reject) => {
       try {
-        client = mqtt.connect('wss://broker.emqx.io:8084/mqtt', {
+client = mqtt.connect('wss://broker.hivemq.com:8884/mqtt', {
           clientId: 'max_' + Math.random().toString(16).slice(2, 10),
           connectTimeout: 5000, reconnectPeriod: 3000
         });
