@@ -1,5 +1,4 @@
 index.html
-[deepseek_html_20261217_e3f124.html](https://github.com/user-attachments/files/36521077/deepseek_html_20261217_e3f124.html)
 <!DOCTYPE html>
 <html lang="ru">
 <head>
